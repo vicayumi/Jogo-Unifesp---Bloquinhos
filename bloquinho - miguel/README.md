@@ -1,0 +1,5 @@
+# AOC · Miguel
+
+O jogo é uma demo em Assembly RISC-V para o simulador FPGRARS, feita só com quadrados, que reúne a luta contra o chefão. Depois da metade da tela o chefão desce, ataca com projéteis em leque e, de tempos em tempos, fica vazado e treme para fazer uma pergunta. Os três chefões usam o mesmo código: o que muda entre eles é um registro de dados com vida, ataque, número de tiros e abertura do leque. O comportamento do chefão é uma máquina de estados em que cada estado faz um quadro de trabalho por vez, e ele ataca mais rápido conforme perde vida. A demo também tem um cronômetro em m:ss contado em quadros e um filminho que congela a ação e passa uma cena numa linha do tempo de 180 quadros, ao chegar na bandeira, ao vencer um chefão ou quando o tempo acaba.
+
+As teclas **A** e **D** movem o bloquinho e **W** ou **ESPAÇO** fazem ele pular. Na pergunta do chefão, **C** responde certo e **E** responde errado. Durante os testes, **1**, **2** e **3** passam as cenas do filminho, **T** deixa só 5 segundos no cronômetro, **ENTER** pula o filminho e **ESC** fecha o jogo.
